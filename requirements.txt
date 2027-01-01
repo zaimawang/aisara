@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+matplotlib
+jupyter
+# only for AiSara-text-demo.ipynb:
+# torch
+# transformers

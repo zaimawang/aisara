@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use AiSara, please cite it."
+title: "AiSara: A Versatile Kriging Engine for Explainable AI, Regression, Classification and Self-Learning with Limited Data"
+type: software
+authors:
+  - name: "Mohamad Zaim Awang Pon"
+    affiliation: "Deep Wadi Sdn. Bhd."
+    orcid: "https://orcid.org/0009-0004-7048-1556"
+url: "https://aisara.ai"
+version: "2026-12-28"
+date-released: "2026-12-28"
